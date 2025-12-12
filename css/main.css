@@ -1,0 +1,99 @@
+/* ========================================
+   RESET Y CONFIGURACIÓN BASE
+======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   VARIABLES GLOBALES
+======================================== */
+:root {
+    --color-primario: #0078ff;
+    --color-secundario: #0056b3;
+    --fondo: #f4f4f4;
+    --texto: #222;
+    --fondo-header: #1a1a1a;
+    --texto-header: #ffffff;
+    --borde-redondo: 10px;
+    --max-width: 1100px;
+}
+
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+/* ========================================
+   HEADER CON FLEXBOX 
+======================================== */
+
+header {
+    background: linear-gradient(to right, #0f0db5, #3c3c3c);
+    color: var(--texto-header);
+    padding: 15px;
+    border-radius: 0% 0% 20% 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    text-align: center;
+    margin-bottom: 0.625rem;
+}
+/* ========================================
+   NAVEGACIÓN CON FLEXBOX 
+======================================== */
+nav.menu {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+}
+
+nav.menu a {
+    color: var(--texto-header);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--borde-redondo);
+    transition: background 0.3s;
+}
+
+nav.menu a:hover {
+    background: var(--color-primario);
+}
+/* ========================================
+   FOOTER
+======================================== */
+footer {
+    text-align: center;
+    padding: 1.25rem;
+}
+
+/* ========================================
+   BOTONES
+======================================== */
+
+.btn-volver {
+    background: var(--color-primario);
+    color: white;
+    padding: 0.625rem 1rem;
+    text-decoration: none;
+    background-color: #222;
+    border-radius: var(--borde-redondo);
+}
+
+.btn-volver:hover {
+    background: var(--color-secundario);
+    box-shadow: #1a1a1a 0px 4px 8px;
+}
+
